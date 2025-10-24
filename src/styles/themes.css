@@ -1,0 +1,219 @@
+/* Modern Glassy Theme System for Orgness */
+
+:root {
+  /* Light Theme - High Contrast */
+  --light-primary: #ffffff;
+  --light-secondary: #f8fafc;
+  --light-accent: #e2e8f0;
+  --light-text: #0f172a;
+  --light-text-muted: #475569;
+  --light-border: #cbd5e1;
+  --light-hover: #f1f5f9;
+  --light-shadow: rgba(0, 0, 0, 0.15);
+  --light-glass: rgba(255, 255, 255, 0.95);
+  
+  /* Brown Theme - High Contrast */
+  --brown-primary: #8b4513;
+  --brown-secondary: #a0522d;
+  --brown-accent: #cd853f;
+  --brown-light: #f5deb3;
+  --brown-text: #1a0f0a;
+  --brown-text-muted: #5d2f0a;
+  --brown-border: #b8860b;
+  --brown-hover: #f0e68c;
+  --brown-shadow: rgba(139, 69, 19, 0.3);
+  --brown-glass: rgba(245, 222, 179, 0.95);
+  
+  /* Yellow Theme - High Contrast */
+  --yellow-primary: #ffd700;
+  --yellow-secondary: #ffed4e;
+  --yellow-accent: #ffc107;
+  --yellow-light: #fff8dc;
+  --yellow-text: #1a1a1a;
+  --yellow-text-muted: #5c4a00;
+  --yellow-border: #d4af00;
+  --yellow-hover: #fff176;
+  --yellow-shadow: rgba(255, 215, 0, 0.4);
+  --yellow-glass: rgba(255, 248, 220, 0.95);
+  
+  /* Dark Theme Variables - High Contrast */
+  --dark-bg: #0f172a;
+  --dark-surface: #1e293b;
+  --dark-surface-elevated: #334155;
+  --dark-text: #f8fafc;
+  --dark-text-muted: #cbd5e1;
+  --dark-border: #64748b;
+  --dark-hover: #334155;
+  --dark-shadow: rgba(0, 0, 0, 0.6);
+  --dark-glass: rgba(30, 41, 59, 0.95);
+}
+
+/* Light Theme - High Contrast */
+.theme-light {
+  --bg-primary: var(--light-primary);
+  --bg-secondary: var(--light-secondary);
+  --bg-accent: var(--light-accent);
+  --text-primary: #0f172a;
+  --text-muted: #475569;
+  --border-color: #cbd5e1;
+  --hover-bg: var(--light-hover);
+  --shadow: var(--light-shadow);
+  --glass-bg: var(--light-glass);
+  --primary-color: #1e40af;
+  --success-color: #059669;
+  --warning-color: #d97706;
+  --danger-color: #dc2626;
+  --info-color: #1d4ed8;
+}
+
+/* Brown Theme */
+.theme-brown {
+  --bg-primary: var(--brown-light);
+  --bg-secondary: var(--brown-primary);
+  --bg-accent: var(--brown-accent);
+  --text-primary: #1a0f0a;
+  --text-muted: #5d2f0a;
+  --border-color: #b8860b;
+  --hover-bg: var(--brown-hover);
+  --shadow: var(--brown-shadow);
+  --glass-bg: var(--brown-glass);
+  --primary-color: #8b4513;
+  --success-color: #228b22;
+  --warning-color: #ff8c00;
+  --danger-color: #dc143c;
+  --info-color: #4169e1;
+}
+
+/* Yellow Theme */
+.theme-yellow {
+  --bg-primary: var(--yellow-light);
+  --bg-secondary: var(--yellow-primary);
+  --bg-accent: var(--yellow-accent);
+  --text-primary: #1a1a1a;
+  --text-muted: #5c4a00;
+  --border-color: #d4af00;
+  --hover-bg: var(--yellow-hover);
+  --shadow: var(--yellow-shadow);
+  --glass-bg: var(--yellow-glass);
+  --primary-color: #ffd700;
+  --success-color: #32cd32;
+  --warning-color: #ffa500;
+  --danger-color: #ff4500;
+  --info-color: #1e90ff;
+}
+
+/* Dark Theme */
+.theme-dark {
+  --bg-primary: var(--dark-bg);
+  --bg-secondary: var(--dark-surface);
+  --bg-accent: var(--dark-surface-elevated);
+  --text-primary: var(--dark-text);
+  --text-muted: var(--dark-text-muted);
+  --border-color: var(--dark-border);
+  --hover-bg: var(--dark-hover);
+  --shadow: var(--dark-shadow);
+  --glass-bg: var(--dark-glass);
+  --primary-color: #8b5cf6;
+  --success-color: #10b981;
+  --warning-color: #f59e0b;
+  --danger-color: #ef4444;
+  --info-color: #3b82f6;
+}
+
+/* Dark Brown Theme */
+.theme-dark-brown {
+  --bg-primary: #1a0f0a;
+  --bg-secondary: #2d1b0f;
+  --bg-accent: #3d2815;
+  --text-primary: #f5deb3;
+  --text-muted: #d2b48c;
+  --border-color: #8b4513;
+  --hover-bg: #3d2815;
+  --shadow: rgba(139, 69, 19, 0.4);
+  --glass-bg: rgba(45, 27, 15, 0.8);
+  --primary-color: #cd853f;
+  --success-color: #32cd32;
+  --warning-color: #ffa500;
+  --danger-color: #ff4500;
+  --info-color: #87ceeb;
+}
+
+/* Dark Yellow Theme */
+.theme-dark-yellow {
+  --bg-primary: #1a1a0a;
+  --bg-secondary: #2d2d0f;
+  --bg-accent: #3d3d15;
+  --text-primary: #fff8dc;
+  --text-muted: #ffd700;
+  --border-color: #ffd700;
+  --hover-bg: #3d3d15;
+  --shadow: rgba(255, 215, 0, 0.4);
+  --glass-bg: rgba(45, 45, 15, 0.8);
+  --primary-color: #ffd700;
+  --success-color: #32cd32;
+  --warning-color: #ffa500;
+  --danger-color: #ff4500;
+  --info-color: #87ceeb;
+}
+
+/* Base Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+  color: var(--text-primary);
+  transition: all 0.3s ease;
+  min-height: 100vh;
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 40% 40%, rgba(120, 219, 255, 0.3) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Glass Effect */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.glass-strong {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Utility Classes */
+.text-primary { color: var(--text-primary); }
+.text-muted { color: var(--text-muted); }
+.bg-primary { background-color: var(--bg-primary); }
+.bg-secondary { background-color: var(--bg-secondary); }
+.bg-accent { background-color: var(--bg-accent); }
+.border { border: 1px solid var(--border-color); }
+.shadow { box-shadow: 0 4px 6px var(--shadow); }
+.hover:hover { background-color: var(--hover-bg); }
